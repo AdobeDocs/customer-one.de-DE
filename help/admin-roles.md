@@ -44,7 +44,7 @@ Die Verwaltungshierarchie kann auf die individuellen Anforderungen Ihres Unterne
 
 >[!NOTE]
 >
->Die Verwaltungshierarchie gilt nicht für Team-Kunden. Team-Kunden haben nur eine einzige **Systemadministrator**-Rolle. Der Vertragseigentümer (_zuvor **primärer Administrator**&#x200B;_genannt) ist der Systemadministrator und hat Zugriff auf die Vertragsdetails und den Abrechnungsverlauf. Wenn Sie der aktuelle Vertragseigentümer sind, können Sie einen bestehenden Systemadministrator (_ zuvor als **sekundärer Administrator**&#x200B;_ bezeichnet) zum Vertragseigentümer ernennen.
+>Die Verwaltungshierarchie gilt nicht für Team-Kunden. Team-Kunden haben nur eine einzige **Systemadministrator**-Rolle. Der Vertragseigentümer (_zuvor **primärer Administrator**_genannt) ist der Systemadministrator und hat Zugriff auf die Vertragsdetails und den Abrechnungsverlauf. Wenn Sie der aktuelle Vertragseigentümer sind, können Sie einen bestehenden Systemadministrator (_ zuvor als **sekundärer Administrator**_ bezeichnet) zum Vertragseigentümer ernennen.
 
 ![Administrator-Bild](assets/storage_admin.png)
 
@@ -52,7 +52,7 @@ _Hierarchie der Administratorrollen_
 
 | Rolle | Beschreibung |
 |--- |--- |
-| **Systemadministrator** | Hauptbenutzer für das Unternehmen; darf alle Verwaltungsaufgaben in der Admin Console ausführen.<br>Außerdem hat er die Berechtigung, die folgenden Verwaltungsfunktionen an andere Benutzer zu delegieren: Produktadministrator, Produktprofiladministrator, Benutzergruppenadministrator, Bereitstellungs-Administrator und Support-Administrator. |
+| **Systemadministrator** | Hauptbenutzer für das Unternehmen; darf alle Verwaltungsaufgaben in der Admin Console ausführen.<br>Außerdem berechtigt zum Delegieren der folgenden Verwaltungsfunktionen an andere Benutzer: Produktadministrator, Produktprofiladministrator, Benutzergruppenadministrator, Bereitstellungs-Administrator und Support-Administrator. |
 | **Produktadministrator** | Verwaltet die diesem Administrator zugewiesenen Produkte und alle damit verbundenen Verwaltungsfunktionen, darunter:<ul><li>Erstellen von Produktprofilen</li><li>Hinzufügen von Benutzern und Benutzergruppen zum Unternehmen, nicht jedoch Entfernen daraus</li><li>Hinzufügen von Benutzern und Benutzergruppen zu Produktprofilen oder Entfernen daraus</li><li>Hinzufügen von Produktprofiladministratoren zu Produktprofilen oder Entfernen daraus</li><li>Hinzufügen anderer Produktadministratoren zu dem Produkt oder Entfernen daraus</li><li>Hinzufügen von Gruppenadministratoren zu Gruppen oder Entfernen daraus</li></ul> |
 | **Produktprofiladministrator** | Verwaltet die diesem Administrator zugewiesenen Produktprofilbeschreibungen sowie alle damit verbundenen Verwaltungsfunktionen, darunter:<ul><li>Hinzufügen von Benutzern und Benutzergruppen zum Unternehmen, nicht jedoch Entfernen daraus</li><li>Hinzufügen von Benutzern und Benutzergruppen zu Produktprofilen oder Entfernen daraus</li><li>Zuweisen oder Widerrufen von Produktberechtigungen für Benutzer und Benutzergruppen in Produktprofilen</li><li>Verwalten der Produktrollen von Benutzern und Benutzergruppen für Produktprofile |
 | **Benutzergruppenadministrator** | Verwaltet die diesem Administrator zugewiesenen Benutzergruppenbeschreibungen und alle damit verbundenen Verwaltungsfunktionen, darunter:<ul><li>Hinzufügen von Benutzern zu Gruppen oder Entfernen daraus</li><li>Hinzufügen von Benutzergruppenadministratoren zu Gruppen oder Entfernen daraus |
